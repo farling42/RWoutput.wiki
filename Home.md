@@ -5,3 +5,5 @@ Welcome to the RWoutput wiki!
 Downloads stats are available [here](http://www.somsubhra.com/github-release-stats/?username=farling42&repository=RWoutput).
 
 Raw release stats are available [here](https://api.github.com/repos/farling42/RWoutput/releases).
+
+The forum post about the tool is [here](http://forums.wolflair.com/showthread.php?t=59981).
