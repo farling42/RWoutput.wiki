@@ -1,5 +1,7 @@
 Welcome to the RWoutput wiki!
 
+[RWoutput for Obsidian MD]
+
 ## Here are some stats
 
 Downloads stats are available [here](https://tooomm.github.io/github-release-stats/?username=farling42&repository=RWoutput).
