@@ -13,7 +13,9 @@ The generated markdown works well with the following:
 
 ## Community Plugins
 
-- AidenLX's Folder Note (which requires Folder Note Core)
+- AidenLX's Folder Note (https://github.com/aidenlx/alx-folder-note)
+- Folder Note Core   (https://github.com/aidenlx/folder-note-core)
+- 
 
 ## Recommended Obsidian Settings
 
