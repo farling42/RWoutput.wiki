@@ -1,6 +1,6 @@
 Welcome to the RWoutput wiki!
 
-[Obsidian MD setup Notes](RWoutput for Obsidian MD)
+[[RWoutput for Obsidian MD]]
 
 ## Here are some stats
 
