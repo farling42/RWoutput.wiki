@@ -17,7 +17,7 @@ The generated markdown works well with the following:
 - Folder Note Core   (https://github.com/aidenlx/folder-note-core)
 - 
 
-## Recommended Obsidian Settings
+## Personal Obsidian Settings
 
 Maybe these are just for my own benefit:
 - Editor: Default new pane mode = Preview
