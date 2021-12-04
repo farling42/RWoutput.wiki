@@ -23,7 +23,8 @@ The generated markdown works well with the following:
 
 Maybe these are just for my own benefit:
 - Editor: Default new pane mode = Preview
-- Editor: Show frontmatter
-- Smart indent lists
-- Fold heading
-- Fold indent
+- Editor: Readable line length = off
+- Editor: Show frontmatter = on
+- Smart indent lists = on
+- Fold heading = on
+- Fold indent = on
