@@ -17,7 +17,7 @@ The generated markdown works well with the following:
     - Folder Note Core   (https://github.com/aidenlx/folder-note-core)
 - Obsidian Leaflet (for map pins) (https://github.com/valentine195/obsidian-leaflet-plugin)
 - Breadcrumbs - for navigation (https://github.com/SkepticMystic/breadcrumbs)
-- soon: Dice Roller (https://github.com/valentine195/obsidian-dice-roller)
+- Dice Roller (https://github.com/valentine195/obsidian-dice-roller)
 
 ## Personal Obsidian Settings
 
