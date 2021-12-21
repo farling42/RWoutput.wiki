@@ -15,9 +15,11 @@ The generated markdown works well with the following:
 
 - AidenLX's Folder Note (https://github.com/aidenlx/alx-folder-note)
     - Folder Note Core   (https://github.com/aidenlx/folder-note-core)
-- Obsidian Leaflet (for map pins) (https://github.com/valentine195/obsidian-leaflet-plugin)
+- Obsidian Leaflet *(for map pins)* (https://github.com/valentine195/obsidian-leaflet-plugin)
 - Breadcrumbs - for navigation (https://github.com/SkepticMystic/breadcrumbs)
 - Dice Roller (https://github.com/valentine195/obsidian-dice-roller)
+- Admonition *(for GM Directions and/or RW styles)* (https://github.com/valentine195/obsidian-admonition)
+- 5E Statblocks (https://github.com/valentine195/obsidian-5e-statblocks)
 
 ## Personal Obsidian Settings
 
